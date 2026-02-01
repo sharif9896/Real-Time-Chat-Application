@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.borde{
+  border-bottom: 0.5px solid #505050;
+}
